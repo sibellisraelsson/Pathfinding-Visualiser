@@ -129,4 +129,4 @@ The project separates algorithm logic, data representation, and visualization to
 
 ## Author
 
-Developed by **Alvin Lieden** as a personal Java programming project.
+Developed by **Sibell Israelsson**.
