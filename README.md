@@ -1,1 +1,1 @@
-# Pathfinding-Visualiser
+# Pathfinding Visualiser
