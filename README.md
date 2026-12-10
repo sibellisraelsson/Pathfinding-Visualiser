@@ -1,5 +1,5 @@
 
-# Pathfinder Visualizer
+# Pathfinding Visualizer
 
 **An interactive Java application that visualizes the Breadth-First Search (BFS) pathfinding algorithm.**
 
